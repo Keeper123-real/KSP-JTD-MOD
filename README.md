@@ -14,6 +14,8 @@ Cryo - The icy moon located in the Rings of the Gas Giant Glerr, Kerbals believe
 Wintersy - Another icy moon of the Gas Giant Glerr, very far away, but still in its orbit, looks like a huge snowball. It looks like the Kraken was playing snowballs!
 
 The mod is currently empty, but I plan to add more content in the near future.
+(And don't ask about the planet Darkius in the mod name, it will appear in the future)
+
 
 
 
